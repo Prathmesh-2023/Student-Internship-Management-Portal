@@ -1,1 +1,0 @@
-# Student-Internship-Management-Portal
